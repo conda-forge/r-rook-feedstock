@@ -3,7 +3,7 @@
 
 package:
   name: r-rook
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fdbe3b4e549306ba28d676fc798d5dd6bc701f3b6393ddb23dc320a581bda6a9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
